@@ -1,0 +1,1 @@
+{"dependencies":{"ws":"^8.18.0"},"description":"Hands-free bilingual voice hotline for construction crews, powered by Twilio Conversation Relay","engines":{"node":">=20"},"license":"MIT","main":"src/server.js","name":"foremanline","scripts":{"start":"node src/server.js","test":"node --test"},"type":"module","version":"1.0.0"}
